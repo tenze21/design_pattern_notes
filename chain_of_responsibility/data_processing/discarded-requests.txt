@@ -1,0 +1,1 @@
+CallRecord[customer=Bob Jones, valid=false, salesLead=false]CallRecord[customer=Carol White, valid=false, salesLead=false]
